@@ -1,0 +1,157 @@
+{
+  "common": {
+    "loading": "Chargement…",
+    "error": "Une erreur est survenue.",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "back": "Retour",
+    "next": "Suivant",
+    "close": "Fermer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "all": "Tous",
+    "yes": "Oui",
+    "no": "Non",
+    "required": "Champ obligatoire",
+    "optional": "optionnel"
+  },
+  "auth": {
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "resetPassword": "Réinitialiser le mot de passe",
+    "signIn": "Se connecter",
+    "totp": "Code à 6 chiffres",
+    "totpLabel": "Saisissez le code de votre application d'authentification",
+    "mfaEnroll": "Configurer l'authentification à deux facteurs",
+    "mfaRequired": "L'authentification à deux facteurs est obligatoire pour accéder à l'espace kinésithérapeute.",
+    "backupCodes": "Codes de secours",
+    "sessionExpired": "Votre session a expiré. Veuillez vous reconnecter.",
+    "invalidCredentials": "Identifiants incorrects.",
+    "passwordStrength": {
+      "weak": "Trop court (12 caractères minimum)",
+      "fair": "Acceptable",
+      "strong": "Bon",
+      "veryStrong": "Excellent"
+    }
+  },
+  "patients": {
+    "title": "Patients",
+    "new": "Nouveau patient",
+    "search": "Rechercher un patient…",
+    "noResults": "Aucun patient trouvé.",
+    "status": {
+      "active": "Actif",
+      "paused": "En pause",
+      "archived": "Archivé",
+      "unlinked": "Non lié"
+    },
+    "tabs": {
+      "assessment": "Bilan",
+      "sessions": "Séances",
+      "exercises": "Exercices",
+      "documents": "Documents"
+    },
+    "eva": "Douleur EVA",
+    "adherence": "Taux d'adhérence",
+    "newSession": "Nouvelle séance",
+    "newAssessment": "Bilan initial",
+    "exportRGPD": "Exporter les données (RGPD)"
+  },
+  "agenda": {
+    "title": "Agenda",
+    "today": "Aujourd'hui",
+    "week": "Semaine",
+    "day": "Jour",
+    "month": "Mois",
+    "newAppointment": "Nouveau rendez-vous",
+    "duration": "Durée (min)",
+    "reason": "Motif",
+    "status": {
+      "confirmed": "Confirmé",
+      "requested": "Demandé",
+      "cancelled": "Annulé",
+      "completed": "Terminé"
+    }
+  },
+  "exercises": {
+    "title": "Bibliothèque d'exercices",
+    "new": "Nouvel exercice",
+    "levels": {
+      "débutant": "Débutant",
+      "intermédiaire": "Intermédiaire",
+      "avancé": "Avancé"
+    },
+    "sets": "séries",
+    "reps": "répétitions",
+    "duration": "secondes",
+    "frequency": "Fréquence",
+    "validate": "Valider l'exercice",
+    "pain": "Douleur ressentie (0–10)",
+    "difficulty": {
+      "easy": "Facile",
+      "correct": "Correct",
+      "hard": "Difficile"
+    },
+    "program": {
+      "title": "Programme d'exercices",
+      "new": "Prescrire un programme",
+      "startDate": "Début",
+      "endDate": "Fin",
+      "active": "Actif",
+      "completed": "Terminé"
+    }
+  },
+  "resources": {
+    "title": "Ressources du cabinet",
+    "available": "Libre",
+    "busy": "Occupé",
+    "myBooking": "Réservé par moi",
+    "book": "Réserver",
+    "release": "Libérer",
+    "types": {
+      "room": "Salle",
+      "machine": "Machine"
+    }
+  },
+  "messages": {
+    "title": "Messages",
+    "noConversations": "Aucune conversation.",
+    "typeMessage": "Écrire un message…",
+    "send": "Envoyer",
+    "newMessage": "Nouveau message"
+  },
+  "patient": {
+    "dashboard": "Mes exercices du jour",
+    "rdv": "Mes rendez-vous",
+    "nextRdv": "Prochain rendez-vous",
+    "noRdv": "Aucun rendez-vous à venir.",
+    "requestRdv": "Demander un rendez-vous",
+    "journal": "Journal de bord",
+    "progression": "Ma progression",
+    "findKine": "Trouver mon kinésithérapeute",
+    "kineCode": "Code kinésithérapeute",
+    "linkAccount": "Lier mon compte"
+  },
+  "registration": {
+    "title": "Créer mon espace patient",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "birthDate": "Date de naissance",
+    "email": "Adresse e-mail",
+    "phone": "Téléphone",
+    "password": "Mot de passe (12 caractères minimum)",
+    "kineCode": "Code kinésithérapeute",
+    "consentRgpd": "J'accepte la politique de confidentialité et le traitement de mes données personnelles de santé conformément au RGPD.",
+    "consentCharter": "J'accepte la charte du cabinet KSPÉ.",
+    "submit": "Créer mon compte",
+    "alreadyAccount": "Déjà un compte ?",
+    "emailSent": "Un e-mail de confirmation a été envoyé à votre adresse."
+  }
+}

@@ -2,26 +2,124 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "@fontsource/italiana/400.css";
+@import "@fontsource/playfair-display/400.css";
+@import "@fontsource/playfair-display/400-italic.css";
+@import "@fontsource/playfair-display/700.css";
+@import "@fontsource/lora/400.css";
+@import "@fontsource/lora/500.css";
+@import "@fontsource/lora/600.css";
 
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #F5F0E1;
+    --foreground: #2A1A0E;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: #F5F0E1;
+    color: #2A1A0E;
+    font-family: "Lora", serif;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    min-height: 100dvh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    color: #5A3A1F;
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
+@layer components {
+  .kspe-banner {
+    @apply relative bg-kspe-primary w-full flex flex-col items-center justify-center py-3 px-4;
+  }
+  .kspe-banner::before,
+  .kspe-banner::after {
+    content: '';
+    @apply absolute left-0 right-0 h-px;
+    background-color: rgba(140, 103, 72, 0.5);
+  }
+  .kspe-banner::before { top: 4px; }
+  .kspe-banner::after  { bottom: 4px; }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  .kspe-wordmark {
+    font-family: "Italiana", serif;
+    font-size: 1.125rem;
+    letter-spacing: 0.24em;
+    color: #F5F0E1;
+    text-transform: uppercase;
+  }
+
+  .kspe-subtitle {
+    font-family: "Lora", serif;
+    font-size: 0.5rem;
+    letter-spacing: 0.34em;
+    color: #D9CEB0;
+    text-transform: uppercase;
+  }
+
+  .kspe-section-banner {
+    @apply bg-kspe-band px-[14px] py-[7px] rounded-[10px];
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    color: #5A3A1F;
+  }
+
+  .kspe-card {
+    @apply bg-white border border-kspe-border rounded-[10px] px-3 py-[10px];
+  }
+
+  .kspe-chip {
+    @apply inline-flex items-center px-3 py-1 rounded-[6px] text-sm font-medium border border-kspe-sand bg-white text-kspe-ink transition-colors;
+  }
+  .kspe-chip.selected {
+    @apply bg-kspe-primary text-kspe-cream border-kspe-primary;
+  }
+
+  .kspe-btn-primary {
+    @apply inline-flex items-center justify-center bg-kspe-primary text-kspe-cream font-bold uppercase px-6 py-3 rounded-[10px] transition-opacity;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 0.1em;
+  }
+  .kspe-btn-primary:hover { opacity: 0.9; }
+  .kspe-btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  .kspe-eva-track {
+    @apply h-[5px] rounded-full bg-kspe-band overflow-hidden;
+  }
+  .kspe-eva-fill {
+    @apply h-full bg-kspe-primary rounded-full transition-all duration-300;
+  }
+
+  .kspe-avatar {
+    @apply flex items-center justify-center rounded-full w-8 h-8 text-kspe-cream;
+    font-family: "Italiana", serif;
+    font-size: 0.8125rem;
+    background-color: #3D2416;
+  }
+
+  .kspe-input {
+    @apply w-full border border-kspe-border rounded-[10px] px-3 py-2 bg-kspe-cream-2 text-kspe-ink placeholder:text-kspe-muted focus:outline-none focus:ring-2 focus:ring-kspe-caramel;
+    font-family: "Lora", serif;
+  }
+
+  .kspe-page {
+    @apply min-h-dvh bg-kspe-cream flex flex-col;
+  }
+
+  .kspe-content {
+    @apply flex-1 px-4 py-4 max-w-2xl mx-auto w-full;
   }
 }
