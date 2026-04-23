@@ -32,8 +32,11 @@ export default async function EspacePage() {
       .gte("start_at", new Date().toISOString())
       .in("status", ["confirmed", "requested"])
       .order("start_at")
-      .limit(1),
+      .limit(1)
+      .maybeSingle(),
   ]);
+
+  type AppointmentRow = { id: string; start_at: string; duration_min: number; reason: string | null; status: string; patient_id: string; kine_id: string; created_at: string };
 
   if (patient?.status === "unlinked") {
     redirect("/trouver-kine");
@@ -56,18 +59,21 @@ export default async function EspacePage() {
     <KspeLayout role="patient" subtitle="Espace patient">
       <div className="kspe-content">
         {/* Next appointment */}
-        {nextAppointment && (
-          <div className="kspe-card mb-4 flex items-center gap-3 border-l-4 border-l-kspe-caramel">
-            <Calendar size={20} className="text-kspe-caramel shrink-0" />
-            <div>
-              <p className="text-xs text-kspe-muted font-lora">Prochain rendez-vous</p>
-              <p className="font-playfair font-bold text-kspe-brown text-sm">
-                {format(new Date(nextAppointment.start_at), "EEEE d MMMM à HH:mm", { locale: fr })}
-              </p>
-              {nextAppointment.reason && <p className="text-xs text-kspe-muted">{nextAppointment.reason}</p>}
+        {nextAppointment && (() => {
+          const appt = nextAppointment as AppointmentRow;
+          return (
+            <div className="kspe-card mb-4 flex items-center gap-3 border-l-4 border-l-kspe-caramel">
+              <Calendar size={20} className="text-kspe-caramel shrink-0" />
+              <div>
+                <p className="text-xs text-kspe-muted font-lora">Prochain rendez-vous</p>
+                <p className="font-playfair font-bold text-kspe-brown text-sm">
+                  {format(new Date(appt.start_at), "EEEE d MMMM à HH:mm", { locale: fr })}
+                </p>
+                {appt.reason && <p className="text-xs text-kspe-muted">{appt.reason}</p>}
+              </div>
             </div>
-          </div>
-        )}
+          );
+        })()}
 
         {/* Today's exercises */}
         <SectionBanner title="Mes exercices du jour" />

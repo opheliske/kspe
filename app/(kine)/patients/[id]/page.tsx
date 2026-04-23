@@ -123,7 +123,7 @@ export default async function PatientDossierPage({ params, searchParams }: Props
                   <div className="mt-2">
                     <p className="text-xs text-kspe-muted mb-1">Objectifs</p>
                     <ul className="list-disc list-inside text-sm font-lora text-kspe-ink">
-                      {a.goals.map((g, i) => <li key={i}>{g}</li>)}
+                      {(a.goals as string[]).map((g: string, i: number) => <li key={i}>{g}</li>)}
                     </ul>
                   </div>
                 )}
@@ -149,7 +149,7 @@ export default async function PatientDossierPage({ params, searchParams }: Props
                 {s.notes && <p className="text-sm font-lora text-kspe-ink mt-1 line-clamp-2">{s.notes}</p>}
                 {s.techniques && s.techniques.length > 0 && (
                   <div className="flex flex-wrap gap-1 mt-1">
-                    {s.techniques.map((t, i) => (
+                    {(s.techniques as string[]).map((t: string, i: number) => (
                       <span key={i} className="text-[10px] bg-kspe-band text-kspe-brown px-2 py-0.5 rounded-full">
                         {t}
                       </span>

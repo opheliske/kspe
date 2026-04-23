@@ -137,7 +137,7 @@ export default function NouveauRdvPage() {
               <option value="">Sélectionner un patient…</option>
               {patients?.map((p) => (
                 <option key={p.user_id} value={p.user_id}>
-                  {(p.profile as { first_name: string; last_name: string } | null)?.first_name} {(p.profile as { first_name: string; last_name: string } | null)?.last_name}
+                  {(p.profile as unknown as { first_name: string; last_name: string } | null)?.first_name} {(p.profile as unknown as { first_name: string; last_name: string } | null)?.last_name}
                 </option>
               ))}
             </select>
