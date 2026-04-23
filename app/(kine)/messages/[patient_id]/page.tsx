@@ -2,7 +2,6 @@ import { createClient } from "@/lib/supabase/server";
 import { redirect, notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
-import { KspeBanner } from "@/components/kspe/KspeBanner";
 import { KspeAvatar } from "@/components/kspe/KspeAvatar";
 import { ChatView } from "@/features/messaging/ChatView";
 

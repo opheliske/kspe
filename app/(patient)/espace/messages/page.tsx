@@ -22,7 +22,7 @@ export default async function PatientMessagesPage() {
         <KspeBanner subtitle="Messages" />
         <div className="flex-1 flex items-center justify-center">
           <p className="text-kspe-muted font-lora italic text-sm text-center px-8">
-            Votre compte n'est pas encore lié à un kinésithérapeute.
+            Votre compte n&apos;est pas encore lié à un kinésithérapeute.
           </p>
         </div>
         <KspeNavbar role="patient" />

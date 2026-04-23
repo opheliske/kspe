@@ -91,7 +91,7 @@ export default function MfaOnboardingPage() {
             Authentification à deux facteurs
           </h1>
           <p className="text-sm text-kspe-muted font-lora italic mt-1">
-            Obligatoire pour protéger l'accès aux dossiers patients.
+            Obligatoire pour protéger l&apos;accès aux dossiers patients.
           </p>
         </div>
 
@@ -105,7 +105,7 @@ export default function MfaOnboardingPage() {
           <div className="flex flex-col gap-4">
             <div className="kspe-card flex flex-col items-center gap-3">
               <p className="text-sm font-lora text-kspe-ink text-center">
-                Scannez ce QR code avec votre application d'authentification
+                Scannez ce QR code avec votre application d&apos;authentification
                 <span className="block text-xs text-kspe-muted mt-1 italic">
                   Google Authenticator, Microsoft Authenticator, Authy, 1Password
                 </span>
@@ -123,7 +123,7 @@ export default function MfaOnboardingPage() {
               </details>
             </div>
             <button onClick={() => setStep("verify")} className="kspe-btn-primary w-full">
-              J'ai scanné le code
+              J&apos;ai scanné le code
             </button>
           </div>
         )}
@@ -158,10 +158,10 @@ export default function MfaOnboardingPage() {
             <div className="kspe-card">
               <h2 className="font-playfair font-bold text-kspe-brown mb-2">Codes de secours</h2>
               <p className="text-xs text-kspe-muted font-lora italic mb-3">
-                Conservez ces codes en lieu sûr. Chaque code ne peut être utilisé qu'une seule fois.
+                Conservez ces codes en lieu sûr. Chaque code ne peut être utilisé qu&apos;une seule fois.
               </p>
               <div className="grid grid-cols-2 gap-2">
-                {(backupCodes.length > 0 ? backupCodes : Array.from({ length: 10 }, (_, i) =>
+                {(backupCodes.length > 0 ? backupCodes : Array.from({ length: 10 }, () =>
                   `KSPE-${Math.random().toString(36).slice(2, 8).toUpperCase()}`
                 )).map((code, i) => (
                   <code key={i} className="text-xs font-mono bg-kspe-band rounded px-2 py-1 text-center">

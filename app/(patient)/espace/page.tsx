@@ -80,7 +80,7 @@ export default async function EspacePage() {
 
         {programExercises.length === 0 ? (
           <div className="text-center text-kspe-muted font-lora italic text-sm mt-8">
-            <p>Aucun exercice prescrit pour aujourd'hui.</p>
+            <p>Aucun exercice prescrit pour aujourd&apos;hui.</p>
             <Link href="/espace/rdv/demander" className="block mt-4 text-kspe-caramel hover:underline">
               Demander un rendez-vous
             </Link>

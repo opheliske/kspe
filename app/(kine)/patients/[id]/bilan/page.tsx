@@ -28,7 +28,7 @@ export default function BilanPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const { register, handleSubmit, watch, formState: { errors } } = useForm<BilanForm>({
+  const { register, handleSubmit, watch } = useForm<BilanForm>({
     resolver: zodResolver(bilanSchema),
     defaultValues: { kind: "initial" },
   });

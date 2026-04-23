@@ -74,7 +74,7 @@ export default async function ParametresPage() {
             <Link href="/parametres/equipe" className="kspe-card flex items-center gap-3">
               <Users size={18} className="text-kspe-caramel" />
               <div className="flex-1">
-                <p className="text-sm font-lora font-medium text-kspe-ink">Gestion de l'équipe</p>
+                <p className="text-sm font-lora font-medium text-kspe-ink">Gestion de l&apos;équipe</p>
                 <p className="text-xs text-kspe-muted">Inviter ou désactiver un kinésithérapeute</p>
               </div>
             </Link>

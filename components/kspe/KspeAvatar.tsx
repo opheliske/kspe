@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { getAvatarColor, getInitials } from "@/lib/utils/avatar";
 import { cn } from "@/lib/utils/cn";
 
@@ -22,7 +23,7 @@ export function KspeAvatar({ firstName, lastName, avatarUrl, size = "md", classN
   if (avatarUrl) {
     return (
       <div className={cn("kspe-avatar overflow-hidden", sizeClasses[size], className)}>
-        <img src={avatarUrl} alt={initials} className="w-full h-full object-cover" />
+        <Image src={avatarUrl} alt={initials} fill className="object-cover" />
       </div>
     );
   }

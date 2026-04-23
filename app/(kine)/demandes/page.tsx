@@ -3,8 +3,6 @@ import { redirect } from "next/navigation";
 import { KspeLayout } from "@/components/kspe/KspeLayout";
 import { SectionBanner } from "@/components/kspe/SectionBanner";
 import { DemandesClient } from "@/features/appointments/DemandesClient";
-import { format } from "date-fns";
-import { fr } from "date-fns/locale";
 
 export default async function DemandesPage() {
   const supabase = await createClient();

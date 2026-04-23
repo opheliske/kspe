@@ -5,7 +5,7 @@ import { Plus } from "lucide-react";
 import { KspeLayout } from "@/components/kspe/KspeLayout";
 import { SectionBanner } from "@/components/kspe/SectionBanner";
 import { AgendaWeekView } from "@/features/appointments/AgendaWeekView";
-import { format, startOfWeek, endOfWeek, addWeeks, subWeeks } from "date-fns";
+import { format, startOfWeek, endOfWeek, addWeeks } from "date-fns";
 import { fr } from "date-fns/locale";
 
 interface Props {

@@ -80,7 +80,7 @@ export default function NouvelExercicePage() {
 
         <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-4">
           <div>
-            <label className="block text-sm font-lora font-medium mb-1">Nom de l'exercice</label>
+            <label className="block text-sm font-lora font-medium mb-1">Nom de l&apos;exercice</label>
             <input type="text" className="kspe-input" {...register("name")} />
             {errors.name && <p className="text-xs text-red-600 mt-1">{errors.name.message}</p>}
           </div>

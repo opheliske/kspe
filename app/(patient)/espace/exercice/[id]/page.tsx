@@ -137,7 +137,7 @@ export default function ExerciceDetailPage() {
         )}
 
         {/* Validation form */}
-        <div className="kspe-section-banner mb-3">Valider l'exercice</div>
+        <div className="kspe-section-banner mb-3">Valider l&apos;exercice</div>
 
         <div className="flex flex-col gap-4">
           <div>

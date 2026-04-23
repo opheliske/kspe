@@ -180,7 +180,7 @@ export default function InscriptionPage() {
             <label className="flex items-start gap-2 cursor-pointer">
               <input type="checkbox" className="mt-0.5 accent-kspe-primary" {...register("consent_rgpd")} />
               <span className="text-xs font-lora text-kspe-ink">
-                J'accepte la{" "}
+                J&apos;accepte la{" "}
                 <Link href="/politique-confidentialite" className="text-kspe-caramel hover:underline">
                   politique de confidentialité
                 </Link>{" "}
@@ -192,7 +192,7 @@ export default function InscriptionPage() {
             <label className="flex items-start gap-2 cursor-pointer">
               <input type="checkbox" className="mt-0.5 accent-kspe-primary" {...register("consent_charter")} />
               <span className="text-xs font-lora text-kspe-ink">
-                J'accepte la charte du cabinet KSPÉ.
+                J&apos;accepte la charte du cabinet KSPÉ.
               </span>
             </label>
             {errors.consent_charter && <p className="text-xs text-red-600">{errors.consent_charter.message}</p>}

@@ -1,9 +1,8 @@
 import { createClient } from "@/lib/supabase/server";
 import { redirect, notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowLeft, Download, Archive } from "lucide-react";
+import { ArrowLeft, Download } from "lucide-react";
 import { KspeLayout } from "@/components/kspe/KspeLayout";
-import { SectionBanner } from "@/components/kspe/SectionBanner";
 import { KspeAvatar } from "@/components/kspe/KspeAvatar";
 import { EvaBar } from "@/components/kspe/EvaBar";
 import { format } from "date-fns";

@@ -77,7 +77,7 @@ export default function JournalPage() {
           </p>
           {todayLog ? (
             <div>
-              <p className="text-xs text-kspe-muted font-lora mb-1">Votre entrée d'aujourd'hui</p>
+              <p className="text-xs text-kspe-muted font-lora mb-1">Votre entrée d&apos;aujourd&apos;hui</p>
               <EvaBar value={todayLog.eva} />
               {todayLog.free_note && (
                 <p className="text-sm font-lora text-kspe-ink mt-2 italic">{todayLog.free_note}</p>
